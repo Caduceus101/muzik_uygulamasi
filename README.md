@@ -21,11 +21,6 @@ Sıradan indiricilerin aksine,özel "Chrome Kamuflajı (User-Agent)" ve "Kör No
 * **Dosya Yönetimi:** `path_provider`
 * **Durum Yönetimi (State Management):** `provider`
 
-##  Kurulum ve Çalıştırma
-
-1. Projeyi bilgisayarınıza klonlayın:
-   ```bash
-   git clone [https://github.com/KULLANICI_ADINIZ/muzik_uygulamasi.git](https://github.com/KULLANICI_ADINIZ/muzik_uygulamasi.git)
 
    ⚠️ Yasal Uyarı
 Bu uygulama yalnızca eğitim amaçlı ve kişisel kullanım için geliştirilmiştir. Telif hakkıyla korunan materyallerin izinsiz indirilmesi ve dağıtılması kullanıcının kendi sorumluluğundadır.
